@@ -1,0 +1,11 @@
+﻿{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "focus-widget-preview",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["http-server", "timer-todo-app", "-p", "5050", "--cors", "-c-1"],
+      "port": 5050
+    }
+  ]
+}

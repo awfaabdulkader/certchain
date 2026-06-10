@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tailwindcss *)",
+      "Bash(npm run *)",
+      "PowerShell(Set-Location \"C:\\\\Users\\\\Awfa\\\\Desktop\\\\blockchain\"; $job = Start-Job { Set-Location \"C:\\\\Users\\\\Awfa\\\\Desktop\\\\blockchain\"; & \"C:\\\\Program Files\\\\nodejs\\\\npm.cmd\" run dev 2>&1 }; Start-Sleep 5; Receive-Job $job)",
+      "PowerShell(Get-Process | Where-Object { $_.Name -eq \"node\" } | Select-Object Id, CPU, WorkingSet, StartTime)"
+    ]
+  }
+}
